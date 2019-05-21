@@ -1,6 +1,4 @@
-OBJETIVOS INICIALES ----- OBJETIVOS FINALES
-
-RESUMEN 
+RESUMEN
 
 Se pretende crear un simulador que imite el funcionamiento básico de un cajero automático. Hemos detallado las funcionalidades del programa como lectura de tarjetas, introducción de código pin y además de ello la realización de distintos servicios que, tras comprobar que tanto la tarjeta como el código pin son correctos , nos muestra en un menú las distintas opciones que podemos realizar en nuestra cuenta como : Retirada e ingreso de efectivo, cambio de código pin, mostrar saldo actual de la cuenta… A continuación explicaremos en que consiste cada una de estas opciones con mayor detalle.
 
